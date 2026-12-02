@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My ID Card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main">
+
+        <!-- FORM - Yahan Information Bharo -->
+        <div class="form-box">
+            <h2>Fill Your Details</h2>
+            <input type="text" id="inputName" placeholder="Enter Name" value="Shikha Verma">
+            <input type="text" id="inputClass" placeholder="Enter Year" value="2nd year ">
+            <input type="text" id="inputRoll" placeholder="Enter Roll No." value="25">
+            <input type="text" id="inputDob" placeholder="Enter D.O.B" value="01-01-2010">
+            <input type="text" id="inputBlood" placeholder="Enter Blood Group" value="O+">
+            <input type="text" id="inputPhone" placeholder="Enter Phone" value="98XXX XXXXX">
+            <input type="text" id="inputAddress" placeholder="Enter Address" value="Lucknow, UP">
+            <label class="photo-label">Choose Photo
+                <input type="file" id="inputPhoto" accept="image/*" hidden>
+            </label>
+            <button onclick="downloadCard()">Download / Print Card</button>
+        </div>
+
+        <!-- ID CARD - Yahan Information Dikhegi -->
+        <div class="id-card" id="idCard">
+
+            <div class="card-top">
+                <p class="school-name">MY  COLLEGE</p>
+                <p class="school-address">Lucknow, Uttar Pradesh</p>
+            </div>
+
+            <div class="card-middle">
+                <img src="https://via.placeholder.com/150" alt="Photo" class="photo" id="cardPhoto">
+                <h2 class="student-name" id="cardName">Shikha Verma</h2>
+                <p class="student-role">STUDENT</p>
+            </div>
+
+            <div class="card-info">
+                <div class="row"><span>Year</span><b id="cardClass">2nd year</b></div>
+                <div class="row"><span>Roll No.</span><b id="cardRoll">25</b></div>
+                <div class="row"><span>D.O.B</span><b id="cardDob">01-01-2010</b></div>
+                <div class="row"><span>Blood Group</span><b id="cardBlood">B+</b></div>
+                <div class="row"><span>Phone</span><b id="cardPhone">98XXX XXXXX</b></div>
+                <div class="row"><span>Address</span><b id="cardAddress"> Lucknow, UP</b></div>
+            </div>
+
+            <div class="card-bottom">
+                <div class="barcode">|||| |||| |||| |||| ||||</div>
+                <p class="card-id">ID NO : STU-2026-025</p>
+                <p class="valid">Valid Till : 2027</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
